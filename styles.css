@@ -1,0 +1,47 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 20px;
+  background: #f8f9fa;
+}
+
+.zona {
+  border: 3px dashed #ccc;
+  border-radius: 10px;
+  padding: 40px;
+  margin: 30px auto;
+  max-width: 500px;
+  cursor: pointer;
+  background: white;
+}
+
+.zona:hover {
+  border-color: #6366f1;
+}
+
+#vista {
+  max-width: 100%;
+  max-height: 300px;
+  margin-top: 15px;
+  display: none;
+  border-radius: 6px;
+}
+
+button {
+  padding: 12px 30px;
+  font-size: 16px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #a5b4fc;
+  cursor: not-allowed;
+}
+
+.cargando {
+  opacity: 0.5;
+}
